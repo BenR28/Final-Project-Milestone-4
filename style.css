@@ -1,0 +1,385 @@
+* {
+    font-family: sans-serif;
+    width: 100%;
+    overflow: visible;
+}
+html {
+    width: 100%;
+}
+img {
+    height: 400px;
+    width: 400px;
+    position: absolute;
+}
+#categoryCardSection {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.categoryCard {
+    position: relative;
+    flex-direction: column;
+
+    text-align: center;
+    
+    margin: 20px 10px;
+    padding: 5px 5px;
+
+    max-width: 350px;
+
+    color:rgb(250, 229, 185);
+}
+.categoryCard h3 {
+    font-size: 80px;
+    background-color:rgb(100, 181, 76);
+    margin: 0;
+}
+.categoryCard p {
+    background-color:rgb(63, 114, 47);
+    max-width: 350px;
+    margin: 0;
+    padding: 0;
+}
+#homeImages {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 70px;
+    flex-wrap: wrap;
+    height:min-content;
+    color:rgb(250, 229, 185);
+}
+.homeImage {
+    position: relative;
+    padding-bottom: 6px;
+}
+.homeFeature {
+    position: relative;
+    flex-direction: column;
+    margin: 0px;
+    margin-bottom: 70px;
+    max-width: 400px;
+    text-align: center;
+}
+#homeImages h3 {
+    color:rgb(250, 229, 185);
+    background-color:rgb(100, 181, 76);
+    padding: 0px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    font-size: 50px;
+}
+#homeImages p {
+    font-size: 20px;
+    color:rgb(250, 229, 185);
+    background-color:rgb(63, 114, 47);
+    width: auto;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+body {
+    background-color: rgb(250, 229, 185);
+    margin: 0 0;
+    padding: 0 0;
+    background-image: url(images/background.png);
+    background-repeat: repeat;
+    background-size: 200px 200px;
+}
+main {
+    margin: 0;
+    padding: 0;
+}
+p {
+    background-color: rgb(100, 181, 76);
+
+    color:rgb(250, 229, 185);
+
+    font-size: 25px;
+
+    line-height: 40px;
+    width: 700px;
+
+    padding: 10px;
+}
+div.pLeft {
+    width: min-content;
+    margin-left: 20px;
+    text-align: left;
+    position: relative;
+    right: 0%;
+}
+div.pRight {
+    width: min-content;
+    margin-right: 20px;
+    text-align: right;
+    position: relative;
+    left: 50%;
+}
+.titlebar {
+    color: white;
+
+    background-color: rgb(100, 181, 76);
+
+    height: 180px;
+}
+.titlebar h1 {
+    font-size: 100px;
+    letter-spacing: 5px;
+
+    padding: 0;
+    margin: 0 10px;
+    width: fit-content;
+}
+.titlebar h2 {
+    padding: 0;
+    margin: 0 10px;
+
+    font-size: 50px;
+    width: fit-content;
+}
+.titlebar img {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+
+    height: 192px;
+    width: 230px;
+}
+.navbar {
+    background-color:rgb(63, 114, 47);
+
+    height: 60px;
+    text-align: center;
+}
+#mobileBR {
+    display: none;
+}
+.navbar a {
+    line-height: 60px;
+    
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    
+    margin: 0 10px;
+
+    background-color: rgb(250, 229, 185);
+    color: rgb(63, 114, 47);
+}
+nav a:hover {
+    background-color: rgb(63, 114, 47);
+    color: rgb(250, 229, 185)
+}
+#formHeader {
+    background-color:rgb(100, 181, 76);
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    font-size: 60px;
+    margin: 0;
+    color:rgb(250, 229, 185);
+    align-self: center;
+    padding-left: 0;
+    padding-right: 0;
+}
+form {
+    text-align: center;
+    color:rgb(250, 229, 185);
+    font-size: 30px;
+
+    background-color:rgb(63, 114, 47);
+}
+label, input {
+    margin: 20px;
+    margin-left: 0;
+    margin-right: 0;
+    width: fit-content;
+    padding: 0;
+}
+#vname, #fname, #lname {
+    height: 40px;
+    font-size: 30px;
+}
+textarea {
+    font-size: 20px;
+    width: fit-content;
+    padding: 0;
+}
+select {
+    font-size: 30px;
+    height: 40px;
+    width: 200px;
+    color: dimgray;
+}
+#selectOne {
+    color: grey;
+}
+.vOverview {
+    margin-top: 100px;
+    color:rgb(250, 229, 185);
+    height: auto; 
+    padding: 10px;
+    width: fit-content;
+    background-color:rgb(63, 114, 47);
+}
+.vInfoL {
+    margin: 0;
+    width: 35%;
+    background-color:rgb(100, 181, 76);
+    height: auto;
+    justify-self: left;
+    font-size: 30px;
+    padding: 5px;
+    text-align: left;
+    float: left;
+    height: 210px;
+}
+table {
+    width: 55%;
+    justify-self: right;
+    margin-right: 0px;
+    background-color:rgb(100, 181, 76);
+    height: 220px;
+    font-size: 20px;
+}
+th, td {
+    padding-left: 15px;
+    padding-right: 15px;
+    text-align: center;
+
+    margin: 5px;
+    border: 5px solid rgb(250, 229, 185);
+    
+    width: max-content;
+}
+.variant {
+    position: relative;
+    height: auto;
+    display: block;
+    overflow: auto;
+}
+.variant h1 {
+    background-color:rgb(100, 181, 76);
+    color:rgb(250, 229, 185);
+    font-size: 100px;
+    text-align: center;
+    height: min-content;
+    padding: 0;
+    margin: 0;
+    margin-top: 100px;
+    width: 100%;
+}
+.variant h4 {
+    background-color:rgb(63, 114, 47);
+    width: 100%;
+    font-size: 50px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color:rgb(250, 229, 185);
+}
+.variant p {
+    padding: 0;
+    margin: 0;
+    color:rgb(250, 229, 185);
+    background-color:rgb(100, 181, 76);
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.vright {
+    text-align: right;
+    float: right;
+}
+.variantImages1, .variantImages2, .variantImages3 {
+    position: relative;
+    float: right;
+    display: inline;
+    bottom: 15px;
+    margin: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.variantImages1 {
+    max-width: 350px;
+    max-height: 350px;
+}
+.variantImages2 {
+    max-width: 300px;
+    max-height: 300px;
+}
+.detailImage1 {
+    max-width: 250px;
+    max-height: 250px;
+    position: absolute;
+    top: 20%;
+    right: 10px;
+}
+details {
+    color:rgb(250, 229, 185);
+    background-color:rgb(100, 181, 76);
+    font-size: 30px;
+    padding: 10px;
+    border: 5px solid rgb(250, 229, 185);
+    max-width: calc(100% - 30px);
+    position: relative;
+    height: auto;
+}
+details summary {
+    height: min-content;
+}
+.variant details p {
+    background-color:rgb(63, 114, 47);
+    width: calc(60% - 20px);
+}
+@media screen and (max-width: 1010px) {
+    .titlebar {
+        width: 100%;
+        height: 50%;
+    }
+    .titlebar img {
+        height: 120px;
+        width: 150px;
+    }
+    .titlebar h1 {
+        font-size: 50px;
+    }
+}
+@media screen and (max-width: 833px) {
+    .navbar {
+        height:120px;
+    }
+    #mobileBR {
+        display: initial;
+    }
+    .navbar a {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+@media screen and (max-width: 930px) {
+    table {
+        width: 95%;
+        height: 160px;
+        margin: 0;
+        margin-top: 10px;
+    }
+    .vInfoL {
+        width: 95%;
+        height: auto;
+        margin: 0;
+    }
+}
+@media screen and (max-width: 600px) {
+    .titlebar h1 {
+        font-size: 50px;
+    }
+    .titlebar img {
+        width: 0;
+        height: 0;
+    }
+}
